@@ -1,0 +1,6 @@
+:HL["/manifesto-madonna-preview/_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/manifesto-madonna-preview/cristo-dali/cristo-800.webp","image",{"imageSrcSet":"/manifesto-madonna-preview/cristo-dali/cristo-400.webp 400w, /manifesto-madonna-preview/cristo-dali/cristo-800.webp 800w","imageSizes":"(min-width: 56rem) 40vw, 80vw","fetchPriority":"high"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"cristo-de-san-juan-de-la-cruz","h":64,"c":"$Q3"}]]
+1:[["children",{"s":"conceptos","c":"$Q2"}]]
+0:{"b":"g81eMqVAmbqnf0E91lEU9","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
