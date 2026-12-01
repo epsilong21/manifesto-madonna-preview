@@ -1,8 +1,8 @@
-:HL["/manifesto-madonna-preview/_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/manifesto-madonna-preview/_next/static/media/1b99372b3eaef0c8-s.p.1gsd1jahc5dg_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/manifesto-madonna-preview/empireo/ascension-640.webp","image",{"imageSrcSet":"/manifesto-madonna-preview/empireo/ascension-640.webp 640w, /manifesto-madonna-preview/empireo/ascension-1200.webp 1200w","imageSizes":"(min-width: 64rem) 44vw, 90vw"}]
 :HL["/manifesto-madonna-preview/descendimiento/descendimiento-700.webp","image",{"imageSrcSet":"/manifesto-madonna-preview/descendimiento/descendimiento-700.webp 700w, /manifesto-madonna-preview/descendimiento/descendimiento-1400.webp 1400w","imageSizes":"(min-width: 64rem) 44vw, 90vw"}]
 :HL["/manifesto-madonna-preview/dulle-griet/dulle-griet-1000.webp","image",{"imageSrcSet":"/manifesto-madonna-preview/dulle-griet/dulle-griet-1000.webp 1000w, /manifesto-madonna-preview/dulle-griet/dulle-griet-2000.webp 2000w","imageSizes":"(min-width: 64rem) 44vw, 90vw"}]
 :HL["/manifesto-madonna-preview/pecados/pecados-1000.webp","image",{"imageSrcSet":"/manifesto-madonna-preview/pecados/pecados-1000.webp 1000w, /manifesto-madonna-preview/pecados/pecados-2000.webp 2000w","imageSizes":"(min-width: 64rem) 44vw, 90vw"}]
 :HL["/manifesto-madonna-preview/cristo-dali/cristo-400.webp","image",{"imageSrcSet":"/manifesto-madonna-preview/cristo-dali/cristo-400.webp 400w, /manifesto-madonna-preview/cristo-dali/cristo-800.webp 800w","imageSizes":"(min-width: 64rem) 44vw, 90vw"}]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"PydTcETxVic8HzR2wGyYo","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"lN8dvmrGO-lnVC31xYieI","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

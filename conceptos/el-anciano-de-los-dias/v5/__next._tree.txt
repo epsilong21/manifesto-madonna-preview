@@ -1,6 +1,6 @@
-:HL["/manifesto-madonna-preview/_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/manifesto-madonna-preview/_next/static/media/1b99372b3eaef0c8-s.p.1gsd1jahc5dg_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":"v5","h":96,"c":"$Q4"}]]
 2:[["children",{"s":"el-anciano-de-los-dias","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"conceptos","c":"$Q2"}]]
-0:{"b":"PydTcETxVic8HzR2wGyYo","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"lN8dvmrGO-lnVC31xYieI","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
